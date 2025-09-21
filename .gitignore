@@ -1,0 +1,10 @@
+__pycache__/
+
+faq__assignment/bin/
+faq__assignment/include/
+faq__assignment/lib/
+
+.env
+.DS_Store
+*.swp
+.vscode/
